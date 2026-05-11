@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bootstrap Forms</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body { background: #f0f2f5; }
+    .card { margin: 30px auto; max-width: 500px; padding: 20px; border-radius: 12px; }
+    h2 { color: #1a1a2e; margin-bottom: 20px; }
+
+    /* Responsive */
+    @media (max-width: 576px) {
+      .card { margin: 15px; padding: 15px; }
+      h2 { font-size: 1.3rem; }
+      .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- SIGN UP -->
+<div class="card shadow">
+  <h2>Sign Up</h2>
+  <form>
+    <div class="mb-3">
+      <label class="form-label">Full Name</label>
+      <input type="text" class="form-control" placeholder="John Doe"/>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" placeholder="john@email.com"/>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Password</label>
+      <input type="password" class="form-control" placeholder="Password"/>
+    </div>
+    <div class="mb-3 form-check">
+      <input type="checkbox" class="form-check-input" id="terms"/>
+      <label class="form-check-label" for="terms">I agree to the Terms</label>
+    </div>
+    <button class="btn btn-primary">Sign Up</button>
+  </form>
+</div>
+
+<!-- SIGN IN -->
+<div class="card shadow">
+  <h2>Sign In</h2>
+  <form>
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" placeholder="john@email.com"/>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Password</label>
+      <input type="password" class="form-control" placeholder="Password"/>
+    </div>
+    <div class="mb-3 form-check">
+      <input type="checkbox" class="form-check-input" id="remember"/>
+      <label class="form-check-label" for="remember">Remember me</label>
+    </div>
+    <button class="btn btn-success">Sign In</button>
+  </form>
+</div>
+
+<!-- CONTACT FORM -->
+<div class="card shadow">
+  <h2>Contact Us</h2>
+  <form>
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input type="text" class="form-control" placeholder="Your name"/>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" placeholder="your@email.com"/>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Message</label>
+      <textarea class="form-control" rows="3" placeholder="Write your message..."></textarea>
+    </div>
+    <button class="btn btn-warning">Send Message</button>
+  </form>
+</div>
+
+<!-- BLOG POST FORM -->
+<div class="card shadow">
+  <h2>Create Blog Post</h2>
+  <form>
+    <div class="mb-3">
+      <label class="form-label">Post Title</label>
+      <input type="text" class="form-control" placeholder="Enter title..."/>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Category</label>
+      <select class="form-select">
+        <option>Technology</option>
+        <option>Marketing</option>
+        <option>Education</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Content</label>
+      <textarea class="form-control" rows="4" placeholder="Write your post..."></textarea>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Thumbnail</label>
+      <input type="file" class="form-control"/>
+    </div>
+    <button class="btn btn-danger">Publish Post</button>
+  </form>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
